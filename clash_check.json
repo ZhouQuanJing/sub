@@ -96,7 +96,7 @@
       "grpc-opts": {
         "grpc-service-name": "glush.de5.v1"
       },
-      "name": "俄罗斯联邦 0078[985ms]",
+      "name": "★ 俄罗斯联邦 0078[移动]",
       "network": "grpc",
       "port": 443,
       "server": "cobblestone.merlano.monster",
@@ -108,7 +108,7 @@
       "uuid": "48289373-b721-437e-88bf-643d4ba37d5f"
     },
     {
-      "name": "罗马尼亚 0008[1116ms]",
+      "name": "罗马尼亚 0008",
       "port": 9002,
       "server": "193.176.84.24",
       "skip-cert-verify": true,
@@ -116,7 +116,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0009[1164ms]",
+      "name": "罗马尼亚 0009",
       "port": 9002,
       "server": "193.176.84.32",
       "skip-cert-verify": true,
@@ -125,7 +125,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0007[1167ms]",
+      "name": "罗马尼亚 0007",
       "port": 9002,
       "server": "193.176.84.27",
       "skip-cert-verify": true,
@@ -134,7 +134,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0043[1174ms]",
+      "name": "罗马尼亚 0043",
       "port": 9002,
       "server": "193.176.84.25",
       "skip-cert-verify": true,
@@ -142,7 +142,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0042[1190ms]",
+      "name": "罗马尼亚 0042",
       "port": 9002,
       "server": "193.176.84.20",
       "skip-cert-verify": true,
@@ -152,7 +152,7 @@
     {
       "client-fingerprint": "firefox",
       "flow": "xtls-rprx-vision",
-      "name": "以色列 0002[1215ms]",
+      "name": "★ 以色列 0002[移动]",
       "port": 443,
       "reality-opts": {
         "public-key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
@@ -167,7 +167,7 @@
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989"
     },
     {
-      "name": "罗马尼亚 0056[1228ms]",
+      "name": "罗马尼亚 0056",
       "port": 9002,
       "server": "193.176.84.34",
       "skip-cert-verify": true,
@@ -175,7 +175,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0046[1232ms]",
+      "name": "罗马尼亚 0046",
       "port": 9002,
       "server": "193.176.84.40",
       "skip-cert-verify": true,
@@ -183,7 +183,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0006[1260ms]",
+      "name": "罗马尼亚 0006",
       "port": 9002,
       "server": "193.176.84.39",
       "skip-cert-verify": true,
@@ -191,7 +191,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0010[1297ms]",
+      "name": "罗马尼亚 0010",
       "port": 9002,
       "server": "193.176.84.19",
       "skip-cert-verify": true,
@@ -200,7 +200,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0013[1299ms]",
+      "name": "罗马尼亚 0013",
       "port": 9002,
       "server": "193.176.84.37",
       "skip-cert-verify": true,
@@ -209,7 +209,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0012[1330ms]",
+      "name": "罗马尼亚 0012",
       "port": 9002,
       "server": "193.176.84.31",
       "skip-cert-verify": true,
@@ -218,7 +218,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0044[1366ms]",
+      "name": "罗马尼亚 0044",
       "port": 9002,
       "server": "193.176.84.36",
       "skip-cert-verify": true,
@@ -227,7 +227,7 @@
       "udp": true
     },
     {
-      "name": "罗马尼亚 0011[1375ms]",
+      "name": "罗马尼亚 0011",
       "port": 9002,
       "server": "193.176.84.26",
       "skip-cert-verify": true,
@@ -240,7 +240,7 @@
         "http/1.1"
       ],
       "client-fingerprint": "firefox",
-      "name": "俄罗斯联邦 0008[1387ms]",
+      "name": "★ 俄罗斯联邦 0008[移动]",
       "network": "ws",
       "port": 443,
       "server": "spindle.filnex.baby",
@@ -262,7 +262,7 @@
         "http/1.1"
       ],
       "client-fingerprint": "firefox",
-      "name": "俄罗斯联邦 0007[1474ms]",
+      "name": "★ 俄罗斯联邦 0007[移动]",
       "network": "ws",
       "port": 443,
       "server": "sienna.merlano.monster",
@@ -282,7 +282,7 @@
     {
       "client-fingerprint": "firefox",
       "flow": "xtls-rprx-vision",
-      "name": "德国 0013[1639ms]",
+      "name": "德国 0013",
       "port": 25330,
       "reality-opts": {
         "public-key": "-F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8",
@@ -301,7 +301,7 @@
         "http/1.1"
       ],
       "client-fingerprint": "firefox",
-      "name": "俄罗斯联邦 0009[1681ms]",
+      "name": "★ 俄罗斯联邦 0009[移动]",
       "network": "ws",
       "port": 443,
       "server": "mintleaf.moltex.click",
@@ -320,7 +320,7 @@
     },
     {
       "client-fingerprint": "firefox",
-      "name": "乌克兰 0001[2010ms]",
+      "name": "乌克兰 0001",
       "network": "ws",
       "port": 443,
       "server": "91.196.163.185",
@@ -344,26 +344,26 @@
       "proxies": [
         "芬兰 0005[783ms]",
         "俄罗斯联邦 0083[912ms]",
-        "俄罗斯联邦 0078[985ms]",
-        "罗马尼亚 0008[1116ms]",
-        "罗马尼亚 0009[1164ms]",
-        "罗马尼亚 0007[1167ms]",
-        "罗马尼亚 0043[1174ms]",
-        "罗马尼亚 0042[1190ms]",
-        "以色列 0002[1215ms]",
-        "罗马尼亚 0056[1228ms]",
-        "罗马尼亚 0046[1232ms]",
-        "罗马尼亚 0006[1260ms]",
-        "罗马尼亚 0010[1297ms]",
-        "罗马尼亚 0013[1299ms]",
-        "罗马尼亚 0012[1330ms]",
-        "罗马尼亚 0044[1366ms]",
-        "罗马尼亚 0011[1375ms]",
-        "俄罗斯联邦 0008[1387ms]",
-        "俄罗斯联邦 0007[1474ms]",
-        "德国 0013[1639ms]",
-        "俄罗斯联邦 0009[1681ms]",
-        "乌克兰 0001[2010ms]"
+        "★ 俄罗斯联邦 0078[移动]",
+        "罗马尼亚 0008",
+        "罗马尼亚 0009",
+        "罗马尼亚 0007",
+        "罗马尼亚 0043",
+        "罗马尼亚 0042",
+        "★ 以色列 0002[移动]",
+        "罗马尼亚 0056",
+        "罗马尼亚 0046",
+        "罗马尼亚 0006",
+        "罗马尼亚 0010",
+        "罗马尼亚 0013",
+        "罗马尼亚 0012",
+        "罗马尼亚 0044",
+        "罗马尼亚 0011",
+        "★ 俄罗斯联邦 0008[移动]",
+        "★ 俄罗斯联邦 0007[移动]",
+        "德国 0013",
+        "★ 俄罗斯联邦 0009[移动]",
+        "乌克兰 0001"
       ],
       "type": "select"
     }
