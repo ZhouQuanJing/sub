@@ -57,7 +57,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "美国 1975[269ms]",
+      "name": "美国 1975",
       "port": 1270,
       "server": "155.117.141.17",
       "skip-cert-verify": true,
@@ -69,7 +69,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0416[424ms]",
+      "name": "★ 英国 0416[商业]",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -81,7 +81,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0980[427ms]",
+      "name": "★ 美国 0980[住宅]",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -93,7 +93,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "新加坡 0013[445ms]",
+      "name": "新加坡 0013",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -105,7 +105,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "新加坡 0017[448ms]",
+      "name": "新加坡 0017",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -117,7 +117,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0976[473ms]",
+      "name": "美国 0976",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -129,7 +129,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0970[492ms]",
+      "name": "美国 0970",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -141,7 +141,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0978[497ms]",
+      "name": "美国 0978",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -153,7 +153,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0981[503ms]",
+      "name": "美国 0981",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -165,7 +165,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0850[506ms]",
+      "name": "美国 0850",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -177,7 +177,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0971[508ms]",
+      "name": "美国 0971",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -189,7 +189,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0968[509ms]",
+      "name": "美国 0968",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -201,7 +201,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0975[509ms]",
+      "name": "美国 0975",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -213,7 +213,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "香港 0030[516ms]",
+      "name": "★ 香港 0030[商业]",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -225,7 +225,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0127[520ms]",
+      "name": "德国 0127",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -237,7 +237,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0131[526ms]",
+      "name": "德国 0131",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -249,7 +249,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "阿联酋 0004[527ms]",
+      "name": "阿联酋 0004",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -261,7 +261,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0972[527ms]",
+      "name": "美国 0972",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -273,7 +273,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0973[529ms]",
+      "name": "美国 0973",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -285,7 +285,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0133[530ms]",
+      "name": "德国 0133",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -297,7 +297,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0479[531ms]",
+      "name": "美国 0479",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -309,7 +309,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0137[536ms]",
+      "name": "德国 0137",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -321,7 +321,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0054[536ms]",
+      "name": "德国 0054",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -333,7 +333,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0064[536ms]",
+      "name": "德国 0064",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -345,7 +345,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0049[538ms]",
+      "name": "德国 0049",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -357,7 +357,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0011[544ms]",
+      "name": "德国 0011",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -369,7 +369,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0139[546ms]",
+      "name": "德国 0139",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -381,7 +381,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0258[547ms]",
+      "name": "英国 0258",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -393,7 +393,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0227[547ms]",
+      "name": "英国 0227",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -405,7 +405,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0030[548ms]",
+      "name": "加拿大 0030",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -417,7 +417,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0048[548ms]",
+      "name": "德国 0048",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -429,7 +429,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0229[548ms]",
+      "name": "英国 0229",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -441,7 +441,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0057[550ms]",
+      "name": "德国 0057",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -453,7 +453,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0047[551ms]",
+      "name": "德国 0047",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -465,7 +465,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0126[551ms]",
+      "name": "德国 0126",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -477,7 +477,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0038[552ms]",
+      "name": "加拿大 0038",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -489,7 +489,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0011[555ms]",
+      "name": "加拿大 0011",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -501,7 +501,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0135[555ms]",
+      "name": "德国 0135",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -513,7 +513,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0008[556ms]",
+      "name": "加拿大 0008",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -525,7 +525,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0007[557ms]",
+      "name": "加拿大 0007",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -537,7 +537,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0036[560ms]",
+      "name": "加拿大 0036",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -549,7 +549,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0039[561ms]",
+      "name": "加拿大 0039",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -561,7 +561,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "新加坡 0041[562ms]",
+      "name": "新加坡 0041",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -573,7 +573,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0034[562ms]",
+      "name": "加拿大 0034",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -585,7 +585,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "新加坡 0039[563ms]",
+      "name": "新加坡 0039",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -597,7 +597,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0033[563ms]",
+      "name": "加拿大 0033",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -609,7 +609,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0967[567ms]",
+      "name": "美国 0967",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -621,7 +621,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0032[572ms]",
+      "name": "加拿大 0032",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -633,7 +633,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0966[574ms]",
+      "name": "美国 0966",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -645,7 +645,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0167[574ms]",
+      "name": "英国 0167",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -657,7 +657,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0224[576ms]",
+      "name": "英国 0224",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -669,7 +669,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "阿联酋 0019[587ms]",
+      "name": "阿联酋 0019",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -681,7 +681,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0058[591ms]",
+      "name": "德国 0058",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -693,7 +693,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0052[597ms]",
+      "name": "德国 0052",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -705,7 +705,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0231[599ms]",
+      "name": "英国 0231",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -717,7 +717,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0065[599ms]",
+      "name": "德国 0065",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -729,7 +729,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0041[604ms]",
+      "name": "德国 0041",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -741,7 +741,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0017[606ms]",
+      "name": "德国 0017",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -753,7 +753,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0013[606ms]",
+      "name": "德国 0013",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -765,7 +765,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0066[611ms]",
+      "name": "德国 0066",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -777,7 +777,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0059[613ms]",
+      "name": "德国 0059",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -789,7 +789,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0038[613ms]",
+      "name": "德国 0038",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -801,7 +801,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0053[614ms]",
+      "name": "德国 0053",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -813,7 +813,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0061[617ms]",
+      "name": "德国 0061",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -825,7 +825,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0130[619ms]",
+      "name": "德国 0130",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -837,7 +837,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0136[621ms]",
+      "name": "德国 0136",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -849,7 +849,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0132[621ms]",
+      "name": "德国 0132",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -861,7 +861,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "新加坡 0040[624ms]",
+      "name": "新加坡 0040",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -873,7 +873,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0129[624ms]",
+      "name": "德国 0129",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -885,7 +885,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0060[625ms]",
+      "name": "德国 0060",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -897,7 +897,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0138[625ms]",
+      "name": "德国 0138",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -909,7 +909,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "新加坡 0038[630ms]",
+      "name": "新加坡 0038",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -921,7 +921,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0257[637ms]",
+      "name": "英国 0257",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -933,7 +933,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0220[644ms]",
+      "name": "英国 0220",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -945,7 +945,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0255[647ms]",
+      "name": "英国 0255",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -957,7 +957,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0126[652ms]",
+      "name": "英国 0126",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -969,7 +969,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "阿联酋 0020[660ms]",
+      "name": "阿联酋 0020",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -981,7 +981,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "阿联酋 0021[666ms]",
+      "name": "阿联酋 0021",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -993,7 +993,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0256[668ms]",
+      "name": "英国 0256",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1005,7 +1005,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "阿联酋 0003[680ms]",
+      "name": "阿联酋 0003",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1017,7 +1017,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0228[693ms]",
+      "name": "英国 0228",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1029,7 +1029,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0232[702ms]",
+      "name": "英国 0232",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1041,7 +1041,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0230[702ms]",
+      "name": "英国 0230",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1053,7 +1053,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0226[707ms]",
+      "name": "英国 0226",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1065,7 +1065,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0233[711ms]",
+      "name": "英国 0233",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1077,7 +1077,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0221[715ms]",
+      "name": "英国 0221",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1089,7 +1089,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0246[715ms]",
+      "name": "英国 0246",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1101,7 +1101,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0103[720ms]",
+      "name": "德国 0103",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1113,7 +1113,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0223[722ms]",
+      "name": "英国 0223",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1125,7 +1125,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "香港 0033[723ms]",
+      "name": "★ 香港 0033[商业]",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1138,7 +1138,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "美国 1976[726ms]",
+      "name": "美国 1976",
       "port": 11371,
       "server": "76.9.109.15",
       "skip-cert-verify": true,
@@ -1150,7 +1150,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "英国 0225[731ms]",
+      "name": "英国 0225",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1161,7 +1161,7 @@
       "udp": true
     },
     {
-      "name": "美国 2007[754ms]",
+      "name": "美国 2007",
       "password": "",
       "port": 9002,
       "server": "138.199.35.212",
@@ -1179,7 +1179,7 @@
         "grpc-service-name": "5b79e8a94241"
       },
       "mode": "gun",
-      "name": "立陶宛 0006[757ms]",
+      "name": "立陶宛 0006",
       "network": "grpc",
       "packet-encoding": "xudp",
       "port": 443,
@@ -1197,7 +1197,7 @@
       "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
     },
     {
-      "name": "美国 2037[762ms]",
+      "name": "美国 2037",
       "password": "None",
       "port": 9002,
       "server": "138.199.35.211",
@@ -1211,7 +1211,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "美国 0811[766ms]",
+      "name": "美国 0811",
       "network": "tcp",
       "port": 11371,
       "server": "76.9.109.69",
@@ -1223,7 +1223,7 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "name": "美国 1994[774ms]",
+      "name": "美国 1994",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.195",
@@ -1246,7 +1246,7 @@
           "/"
         ]
       },
-      "name": "德国 0630[786ms]",
+      "name": "德国 0630",
       "network": "http",
       "port": 40018,
       "server": "ger5-web.onlineblog.ir",
@@ -1256,7 +1256,7 @@
       "xudp": true
     },
     {
-      "name": "美国 1993[792ms]",
+      "name": "美国 1993",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.216",
@@ -1268,7 +1268,7 @@
       "username": "null"
     },
     {
-      "name": "美国 2036[793ms]",
+      "name": "美国 2036",
       "port": 9002,
       "server": "138.199.35.215",
       "skip-cert-verify": true,
@@ -1279,7 +1279,7 @@
       "udp": true
     },
     {
-      "name": "美国 2009[801ms]",
+      "name": "美国 2009",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.207",
@@ -1291,7 +1291,7 @@
       "username": "null"
     },
     {
-      "name": "美国 2018[806ms]",
+      "name": "美国 2018",
       "password": "None",
       "port": 9002,
       "server": "138.199.35.206",
@@ -1303,7 +1303,7 @@
       "username": "null"
     },
     {
-      "name": "美国 1991[807ms]",
+      "name": "美国 1991",
       "port": 9002,
       "server": "138.199.35.205",
       "skip-cert-verify": true,
@@ -1315,7 +1315,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "英国 0484[807ms]",
+      "name": "英国 0484",
       "port": 1270,
       "server": "82.153.62.153",
       "skip-cert-verify": true,
@@ -1326,7 +1326,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0035[811ms]",
+      "name": "加拿大 0035",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1337,7 +1337,7 @@
       "udp": true
     },
     {
-      "name": "美国 1981[811ms]",
+      "name": "美国 1981",
       "port": 9002,
       "server": "138.199.35.206",
       "skip-cert-verify": true,
@@ -1347,7 +1347,7 @@
       "udp": true
     },
     {
-      "name": "美国 2020[814ms]",
+      "name": "美国 2020",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.220",
@@ -1360,7 +1360,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0010[816ms]",
+      "name": "加拿大 0010",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1371,7 +1371,7 @@
       "udp": true
     },
     {
-      "name": "美国 2001[816ms]",
+      "name": "美国 2001",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.217",
@@ -1384,7 +1384,7 @@
       "username": "null"
     },
     {
-      "name": "美国 1971[817ms]",
+      "name": "美国 1971",
       "port": 9002,
       "server": "138.199.35.216",
       "skip-cert-verify": true,
@@ -1393,7 +1393,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0974[817ms]",
+      "name": "美国 0974",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1404,7 +1404,7 @@
       "udp": true
     },
     {
-      "name": "美国 2021[823ms]",
+      "name": "美国 2021",
       "port": 9002,
       "server": "138.199.35.195",
       "skip-cert-verify": true,
@@ -1415,7 +1415,7 @@
       "udp": true
     },
     {
-      "name": "美国 1982[824ms]",
+      "name": "美国 1982",
       "port": 9002,
       "server": "138.199.35.201",
       "skip-cert-verify": true,
@@ -1426,7 +1426,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2029[827ms]",
+      "name": "美国 2029",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.206",
@@ -1438,7 +1438,7 @@
       "username": "null"
     },
     {
-      "name": "美国 2034[828ms]",
+      "name": "美国 2034",
       "password": "",
       "port": 9002,
       "server": "138.199.35.197",
@@ -1451,7 +1451,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 1996[830ms]",
+      "name": "美国 1996",
       "port": 9002,
       "server": "138.199.35.196",
       "skip-cert-verify": true,
@@ -1461,7 +1461,7 @@
       "udp": true
     },
     {
-      "name": "美国 2008[833ms]",
+      "name": "美国 2008",
       "password": "None",
       "port": 9002,
       "server": "138.199.35.219",
@@ -1475,7 +1475,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "新加坡 0050[835ms]",
+      "name": "新加坡 0050",
       "network": "tcp",
       "port": 11371,
       "server": "188.191.111.36",
@@ -1489,7 +1489,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "德国 0637[842ms]",
+      "name": "德国 0637",
       "port": 11371,
       "server": "151.242.31.132",
       "skip-cert-verify": true,
@@ -1499,7 +1499,7 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "name": "未知 0628[852ms]",
+      "name": "★ 未知 0628[商业]",
       "port": 443,
       "server": "172.64.69.89",
       "skip-cert-verify": true,
@@ -1510,7 +1510,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "美国 1978[860ms]",
+      "name": "美国 1978",
       "port": 1270,
       "server": "158.173.6.208",
       "skip-cert-verify": true,
@@ -1520,7 +1520,7 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "name": "未知 0617[872ms]",
+      "name": "★ 未知 0617[商业]",
       "port": 443,
       "server": "172.64.68.89",
       "skip-cert-verify": true,
@@ -1528,7 +1528,7 @@
       "type": "http"
     },
     {
-      "name": "美国 2033[873ms]",
+      "name": "美国 2033",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.198",
@@ -1541,7 +1541,7 @@
       "username": "null"
     },
     {
-      "name": "美国 2028[875ms]",
+      "name": "美国 2028",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.202",
@@ -1554,7 +1554,7 @@
       "username": "null"
     },
     {
-      "name": "美国 2024[878ms]",
+      "name": "美国 2024",
       "password": "",
       "port": 9002,
       "server": "138.199.35.200",
@@ -1569,7 +1569,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "阿联酋 0092[884ms]",
+      "name": "阿联酋 0092",
       "port": 1270,
       "server": "151.247.88.89",
       "skip-cert-verify": true,
@@ -1580,7 +1580,7 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "name": "美国 2050[887ms]",
+      "name": "美国 2050",
       "port": 9002,
       "server": "138.199.35.220",
       "skip-cert-verify": true,
@@ -1592,7 +1592,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0029[890ms]",
+      "name": "加拿大 0029",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1605,7 +1605,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "英国 0485[900ms]",
+      "name": "英国 0485",
       "port": 11371,
       "server": "82.153.62.78",
       "skip-cert-verify": true,
@@ -1617,7 +1617,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "德国 0635[902ms]",
+      "name": "德国 0635",
       "port": 11371,
       "server": "151.242.31.186",
       "skip-cert-verify": true,
@@ -1629,7 +1629,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "阿联酋 0091[908ms]",
+      "name": "阿联酋 0091",
       "port": 1270,
       "server": "151.241.36.8",
       "skip-cert-verify": true,
@@ -1640,7 +1640,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0037[920ms]",
+      "name": "加拿大 0037",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1653,7 +1653,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "英国 0297[922ms]",
+      "name": "英国 0297",
       "network": "tcp",
       "port": 11371,
       "server": "82.153.62.24",
@@ -1667,7 +1667,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "德国 0634[924ms]",
+      "name": "德国 0634",
       "port": 1270,
       "server": "64.204.147.197",
       "skip-cert-verify": true,
@@ -1679,7 +1679,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0963[958ms]",
+      "name": "美国 0963",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -1690,7 +1690,7 @@
       "udp": true
     },
     {
-      "name": "美国 2017[983ms]",
+      "name": "美国 2017",
       "port": 443,
       "server": "35.233.232.48",
       "skip-cert-verify": true,
@@ -1701,7 +1701,7 @@
       "udp": true
     },
     {
-      "name": "法国 0173[1022ms]",
+      "name": "法国 0173",
       "port": 6103,
       "server": "87.98.174.157",
       "skip-cert-verify": true,
@@ -1710,7 +1710,7 @@
       "udp": true
     },
     {
-      "name": "罗马尼亚 0013[1039ms]",
+      "name": "罗马尼亚 0013",
       "port": 9002,
       "server": "193.176.84.27",
       "skip-cert-verify": true,
@@ -1719,7 +1719,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0016[1058ms]",
+      "name": "罗马尼亚 0016",
       "port": 9002,
       "server": "193.176.84.19",
       "skip-cert-verify": true,
@@ -1728,7 +1728,7 @@
       "type": "http"
     },
     {
-      "name": "荷兰 0248[1065ms]",
+      "name": "荷兰 0248",
       "password": "null",
       "port": 9002,
       "server": "84.17.47.147",
@@ -1741,7 +1741,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "德国 0141[1068ms]",
+      "name": "德国 0141",
       "network": "tcp",
       "port": 1270,
       "server": "64.204.147.125",
@@ -1753,7 +1753,7 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "name": "德国 0629[1087ms]",
+      "name": "德国 0629",
       "password": "None",
       "port": 9002,
       "server": "158.173.154.4",
@@ -1763,7 +1763,7 @@
       "udp": true
     },
     {
-      "name": "罗马尼亚 0017[1100ms]",
+      "name": "罗马尼亚 0017",
       "port": 9002,
       "server": "193.176.84.26",
       "skip-cert-verify": true,
@@ -1772,7 +1772,7 @@
       "type": "http"
     },
     {
-      "name": "荷兰 0250[1100ms]",
+      "name": "荷兰 0250",
       "password": "None",
       "port": 9002,
       "server": "84.17.47.123",
@@ -1782,7 +1782,7 @@
       "udp": true
     },
     {
-      "name": "德国 0633[1103ms]",
+      "name": "德国 0633",
       "port": 9002,
       "server": "158.173.154.5",
       "skip-cert-verify": true,
@@ -1791,7 +1791,7 @@
       "udp": true
     },
     {
-      "name": "罗马尼亚 0006[1104ms]",
+      "name": "罗马尼亚 0006",
       "password": "None",
       "port": 9002,
       "server": "193.176.84.24",
@@ -1801,7 +1801,7 @@
       "udp": true
     },
     {
-      "name": "荷兰 0247[1106ms]",
+      "name": "荷兰 0247",
       "port": 9002,
       "server": "84.17.47.125",
       "skip-cert-verify": true,
@@ -1810,7 +1810,7 @@
       "udp": true
     },
     {
-      "name": "荷兰 0245[1114ms]",
+      "name": "荷兰 0245",
       "password": "null",
       "port": 9002,
       "server": "84.17.47.148",
@@ -1821,7 +1821,7 @@
       "username": "null"
     },
     {
-      "name": "美国 2006[1157ms]",
+      "name": "美国 2006",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.219",
@@ -1834,7 +1834,7 @@
       "username": "null"
     },
     {
-      "name": "美国 2030[1160ms]",
+      "name": "美国 2030",
       "password": "None",
       "port": 9002,
       "server": "138.199.35.216",
@@ -1848,7 +1848,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "加拿大 0068[1217ms]",
+      "name": "加拿大 0068",
       "network": "tcp",
       "port": 11371,
       "server": "178.93.212.60",
@@ -1860,7 +1860,7 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "name": "德国 0632[1228ms]",
+      "name": "德国 0632",
       "port": 9002,
       "server": "158.173.154.1",
       "skip-cert-verify": true,
@@ -1869,7 +1869,7 @@
       "udp": true
     },
     {
-      "name": "荷兰 0252[1228ms]",
+      "name": "荷兰 0252",
       "port": 9002,
       "server": "84.17.47.124",
       "skip-cert-verify": true,
@@ -1878,7 +1878,7 @@
       "udp": true
     },
     {
-      "name": "罗马尼亚 0049[1232ms]",
+      "name": "罗马尼亚 0049",
       "port": 9002,
       "server": "193.176.84.25",
       "skip-cert-verify": true,
@@ -1886,7 +1886,7 @@
       "type": "http"
     },
     {
-      "name": "荷兰 0246[1235ms]",
+      "name": "荷兰 0246",
       "password": "null",
       "port": 9002,
       "server": "84.17.47.125",
@@ -1897,7 +1897,7 @@
       "username": "null"
     },
     {
-      "name": "罗马尼亚 0012[1239ms]",
+      "name": "罗马尼亚 0012",
       "port": 9002,
       "server": "193.176.84.39",
       "skip-cert-verify": true,
@@ -1905,7 +1905,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0048[1277ms]",
+      "name": "罗马尼亚 0048",
       "port": 9002,
       "server": "193.176.84.20",
       "skip-cert-verify": true,
@@ -1913,7 +1913,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0019[1328ms]",
+      "name": "罗马尼亚 0019",
       "port": 9002,
       "server": "193.176.84.37",
       "skip-cert-verify": true,
@@ -1922,7 +1922,7 @@
       "type": "http"
     },
     {
-      "name": "荷兰 0251[1378ms]",
+      "name": "荷兰 0251",
       "password": "None",
       "port": 9002,
       "server": "84.17.47.148",
@@ -1932,7 +1932,7 @@
       "udp": true
     },
     {
-      "name": "罗马尼亚 0014[1405ms]",
+      "name": "罗马尼亚 0014",
       "port": 9002,
       "server": "193.176.84.24",
       "skip-cert-verify": true,
@@ -1940,7 +1940,7 @@
       "type": "http"
     },
     {
-      "name": "荷兰 0249[1420ms]",
+      "name": "荷兰 0249",
       "password": "None",
       "port": 9002,
       "server": "84.17.47.149",
@@ -1950,7 +1950,7 @@
       "udp": true
     },
     {
-      "name": "罗马尼亚 0015[1425ms]",
+      "name": "罗马尼亚 0015",
       "port": 9002,
       "server": "193.176.84.32",
       "skip-cert-verify": true,
@@ -1959,7 +1959,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0050[1434ms]",
+      "name": "罗马尼亚 0050",
       "port": 9002,
       "server": "193.176.84.36",
       "skip-cert-verify": true,
@@ -1968,7 +1968,7 @@
       "udp": true
     },
     {
-      "name": "罗马尼亚 0062[1444ms]",
+      "name": "罗马尼亚 0062",
       "port": 9002,
       "server": "193.176.84.34",
       "skip-cert-verify": true,
@@ -1976,7 +1976,7 @@
       "type": "http"
     },
     {
-      "name": "美国 2233[1445ms]",
+      "name": "美国 2233",
       "password": "1b609740-eec2-11ef-8543-f23c93136cb3",
       "port": 5443,
       "server": "9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com",
@@ -1986,7 +1986,7 @@
       "username": "1b609740-eec2-11ef-8543-f23c93136cb3"
     },
     {
-      "name": "罗马尼亚 0052[1461ms]",
+      "name": "罗马尼亚 0052",
       "port": 9002,
       "server": "193.176.84.40",
       "skip-cert-verify": true,
@@ -1995,7 +1995,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0977[1483ms]",
+      "name": "美国 0977",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -2006,7 +2006,7 @@
       "udp": true
     },
     {
-      "name": "美国 2005[1495ms]",
+      "name": "美国 2005",
       "password": "",
       "port": 9002,
       "server": "138.199.35.207",
@@ -2020,7 +2020,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0847[1509ms]",
+      "name": "美国 0847",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -2031,7 +2031,7 @@
       "udp": true
     },
     {
-      "name": "罗马尼亚 0018[1541ms]",
+      "name": "罗马尼亚 0018",
       "port": 9002,
       "server": "193.176.84.31",
       "skip-cert-verify": true,
@@ -2041,7 +2041,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "德国 0015[1545ms]",
+      "name": "德国 0015",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -2052,7 +2052,7 @@
       "udp": true
     },
     {
-      "name": "捷克 0034[1552ms]",
+      "name": "捷克 0034",
       "password": "None",
       "port": 9443,
       "server": "152.233.16.174",
@@ -2063,7 +2063,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0969[1568ms]",
+      "name": "美国 0969",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -2075,7 +2075,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0979[1572ms]",
+      "name": "美国 0979",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -2087,7 +2087,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0031[1609ms]",
+      "name": "加拿大 0031",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -2099,7 +2099,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "美国 0965[1613ms]",
+      "name": "美国 0965",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -2110,7 +2110,7 @@
       "udp": true
     },
     {
-      "name": "澳大利亚 0022[1623ms]",
+      "name": "澳大利亚 0022",
       "port": 443,
       "server": "103.62.50.130",
       "skip-cert-verify": true,
@@ -2118,7 +2118,7 @@
       "type": "http"
     },
     {
-      "name": "厄瓜多尔 0002[1855ms]",
+      "name": "厄瓜多尔 0002",
       "port": 9443,
       "server": "38.165.231.71",
       "skip-cert-verify": true,
@@ -2129,7 +2129,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0012[2169ms]",
+      "name": "加拿大 0012",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -2142,7 +2142,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "加拿大 0114[2231ms]",
+      "name": "加拿大 0114",
       "port": 1270,
       "server": "178.93.212.62",
       "skip-cert-verify": true,
@@ -2153,7 +2153,7 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "name": "美国 1970[2314ms]",
+      "name": "美国 1970",
       "network": "ws",
       "port": 2095,
       "server": "216.24.57.1",
@@ -2171,7 +2171,7 @@
     },
     {
       "cipher": "aes-256-gcm",
-      "name": "加拿大 0009[2387ms]",
+      "name": "加拿大 0009",
       "network": "tcp",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "port": 19999,
@@ -2184,7 +2184,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "加拿大 0082[2465ms]",
+      "name": "加拿大 0082",
       "network": "tcp",
       "port": 11371,
       "server": "178.93.212.42",
@@ -2196,7 +2196,7 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "name": "台湾 0106[2473ms]",
+      "name": "★ 台湾 0106[住宅]",
       "password": "2902c46c8493",
       "port": 443,
       "server": "er8u54dh.df6h451rh.xin",
@@ -2207,7 +2207,7 @@
     },
     {
       "client-fingerprint": "chrome",
-      "name": "台湾 0105[2567ms]",
+      "name": "★ 台湾 0105[商业]",
       "password": "0324fbc29561",
       "port": 443,
       "server": "a54ge.df6h451rh.xin",
@@ -2222,7 +2222,7 @@
       ],
       "client-fingerprint": "chrome",
       "encryption": "none",
-      "name": "未知 0901[2894ms]",
+      "name": "未知 0901",
       "network": "xhttp",
       "packet-encoding": "xudp",
       "port": 443,
@@ -2245,192 +2245,192 @@
     {
       "name": "🚀 所有节点",
       "proxies": [
-        "美国 1975[269ms]",
-        "英国 0416[424ms]",
-        "美国 0980[427ms]",
-        "新加坡 0013[445ms]",
-        "新加坡 0017[448ms]",
-        "美国 0976[473ms]",
-        "美国 0970[492ms]",
-        "美国 0978[497ms]",
-        "美国 0981[503ms]",
-        "美国 0850[506ms]",
-        "美国 0971[508ms]",
-        "美国 0968[509ms]",
-        "美国 0975[509ms]",
-        "香港 0030[516ms]",
-        "德国 0127[520ms]",
-        "德国 0131[526ms]",
-        "阿联酋 0004[527ms]",
-        "美国 0972[527ms]",
-        "美国 0973[529ms]",
-        "德国 0133[530ms]",
-        "美国 0479[531ms]",
-        "德国 0137[536ms]",
-        "德国 0054[536ms]",
-        "德国 0064[536ms]",
-        "德国 0049[538ms]",
-        "德国 0011[544ms]",
-        "德国 0139[546ms]",
-        "英国 0258[547ms]",
-        "英国 0227[547ms]",
-        "加拿大 0030[548ms]",
-        "德国 0048[548ms]",
-        "英国 0229[548ms]",
-        "德国 0057[550ms]",
-        "德国 0047[551ms]",
-        "德国 0126[551ms]",
-        "加拿大 0038[552ms]",
-        "加拿大 0011[555ms]",
-        "德国 0135[555ms]",
-        "加拿大 0008[556ms]",
-        "加拿大 0007[557ms]",
-        "加拿大 0036[560ms]",
-        "加拿大 0039[561ms]",
-        "新加坡 0041[562ms]",
-        "加拿大 0034[562ms]",
-        "新加坡 0039[563ms]",
-        "加拿大 0033[563ms]",
-        "美国 0967[567ms]",
-        "加拿大 0032[572ms]",
-        "美国 0966[574ms]",
-        "英国 0167[574ms]",
-        "英国 0224[576ms]",
-        "阿联酋 0019[587ms]",
-        "德国 0058[591ms]",
-        "德国 0052[597ms]",
-        "英国 0231[599ms]",
-        "德国 0065[599ms]",
-        "德国 0041[604ms]",
-        "德国 0017[606ms]",
-        "德国 0013[606ms]",
-        "德国 0066[611ms]",
-        "德国 0059[613ms]",
-        "德国 0038[613ms]",
-        "德国 0053[614ms]",
-        "德国 0061[617ms]",
-        "德国 0130[619ms]",
-        "德国 0136[621ms]",
-        "德国 0132[621ms]",
-        "新加坡 0040[624ms]",
-        "德国 0129[624ms]",
-        "德国 0060[625ms]",
-        "德国 0138[625ms]",
-        "新加坡 0038[630ms]",
-        "英国 0257[637ms]",
-        "英国 0220[644ms]",
-        "英国 0255[647ms]",
-        "英国 0126[652ms]",
-        "阿联酋 0020[660ms]",
-        "阿联酋 0021[666ms]",
-        "英国 0256[668ms]",
-        "阿联酋 0003[680ms]",
-        "英国 0228[693ms]",
-        "英国 0232[702ms]",
-        "英国 0230[702ms]",
-        "英国 0226[707ms]",
-        "英国 0233[711ms]",
-        "英国 0221[715ms]",
-        "英国 0246[715ms]",
-        "德国 0103[720ms]",
-        "英国 0223[722ms]",
-        "香港 0033[723ms]",
-        "美国 1976[726ms]",
-        "英国 0225[731ms]",
-        "美国 2007[754ms]",
-        "立陶宛 0006[757ms]",
-        "美国 2037[762ms]",
-        "美国 0811[766ms]",
-        "美国 1994[774ms]",
-        "德国 0630[786ms]",
-        "美国 1993[792ms]",
-        "美国 2036[793ms]",
-        "美国 2009[801ms]",
-        "美国 2018[806ms]",
-        "美国 1991[807ms]",
-        "英国 0484[807ms]",
-        "加拿大 0035[811ms]",
-        "美国 1981[811ms]",
-        "美国 2020[814ms]",
-        "加拿大 0010[816ms]",
-        "美国 2001[816ms]",
-        "美国 1971[817ms]",
-        "美国 0974[817ms]",
-        "美国 2021[823ms]",
-        "美国 1982[824ms]",
-        "美国 2029[827ms]",
-        "美国 2034[828ms]",
-        "美国 1996[830ms]",
-        "美国 2008[833ms]",
-        "新加坡 0050[835ms]",
-        "德国 0637[842ms]",
-        "未知 0628[852ms]",
-        "美国 1978[860ms]",
-        "未知 0617[872ms]",
-        "美国 2033[873ms]",
-        "美国 2028[875ms]",
-        "美国 2024[878ms]",
-        "阿联酋 0092[884ms]",
-        "美国 2050[887ms]",
-        "加拿大 0029[890ms]",
-        "英国 0485[900ms]",
-        "德国 0635[902ms]",
-        "阿联酋 0091[908ms]",
-        "加拿大 0037[920ms]",
-        "英国 0297[922ms]",
-        "德国 0634[924ms]",
-        "美国 0963[958ms]",
-        "美国 2017[983ms]",
-        "法国 0173[1022ms]",
-        "罗马尼亚 0013[1039ms]",
-        "罗马尼亚 0016[1058ms]",
-        "荷兰 0248[1065ms]",
-        "德国 0141[1068ms]",
-        "德国 0629[1087ms]",
-        "罗马尼亚 0017[1100ms]",
-        "荷兰 0250[1100ms]",
-        "德国 0633[1103ms]",
-        "罗马尼亚 0006[1104ms]",
-        "荷兰 0247[1106ms]",
-        "荷兰 0245[1114ms]",
-        "美国 2006[1157ms]",
-        "美国 2030[1160ms]",
-        "加拿大 0068[1217ms]",
-        "德国 0632[1228ms]",
-        "荷兰 0252[1228ms]",
-        "罗马尼亚 0049[1232ms]",
-        "荷兰 0246[1235ms]",
-        "罗马尼亚 0012[1239ms]",
-        "罗马尼亚 0048[1277ms]",
-        "罗马尼亚 0019[1328ms]",
-        "荷兰 0251[1378ms]",
-        "罗马尼亚 0014[1405ms]",
-        "荷兰 0249[1420ms]",
-        "罗马尼亚 0015[1425ms]",
-        "罗马尼亚 0050[1434ms]",
-        "罗马尼亚 0062[1444ms]",
-        "美国 2233[1445ms]",
-        "罗马尼亚 0052[1461ms]",
-        "美国 0977[1483ms]",
-        "美国 2005[1495ms]",
-        "美国 0847[1509ms]",
-        "罗马尼亚 0018[1541ms]",
-        "德国 0015[1545ms]",
-        "捷克 0034[1552ms]",
-        "美国 0969[1568ms]",
-        "美国 0979[1572ms]",
-        "加拿大 0031[1609ms]",
-        "美国 0965[1613ms]",
-        "澳大利亚 0022[1623ms]",
-        "厄瓜多尔 0002[1855ms]",
-        "加拿大 0012[2169ms]",
-        "加拿大 0114[2231ms]",
-        "美国 1970[2314ms]",
-        "加拿大 0009[2387ms]",
-        "加拿大 0082[2465ms]",
-        "台湾 0106[2473ms]",
-        "台湾 0105[2567ms]",
-        "未知 0901[2894ms]"
+        "美国 1975",
+        "★ 英国 0416[商业]",
+        "★ 美国 0980[住宅]",
+        "新加坡 0013",
+        "新加坡 0017",
+        "美国 0976",
+        "美国 0970",
+        "美国 0978",
+        "美国 0981",
+        "美国 0850",
+        "美国 0971",
+        "美国 0968",
+        "美国 0975",
+        "★ 香港 0030[商业]",
+        "德国 0127",
+        "德国 0131",
+        "阿联酋 0004",
+        "美国 0972",
+        "美国 0973",
+        "德国 0133",
+        "美国 0479",
+        "德国 0137",
+        "德国 0054",
+        "德国 0064",
+        "德国 0049",
+        "德国 0011",
+        "德国 0139",
+        "英国 0258",
+        "英国 0227",
+        "加拿大 0030",
+        "德国 0048",
+        "英国 0229",
+        "德国 0057",
+        "德国 0047",
+        "德国 0126",
+        "加拿大 0038",
+        "加拿大 0011",
+        "德国 0135",
+        "加拿大 0008",
+        "加拿大 0007",
+        "加拿大 0036",
+        "加拿大 0039",
+        "新加坡 0041",
+        "加拿大 0034",
+        "新加坡 0039",
+        "加拿大 0033",
+        "美国 0967",
+        "加拿大 0032",
+        "美国 0966",
+        "英国 0167",
+        "英国 0224",
+        "阿联酋 0019",
+        "德国 0058",
+        "德国 0052",
+        "英国 0231",
+        "德国 0065",
+        "德国 0041",
+        "德国 0017",
+        "德国 0013",
+        "德国 0066",
+        "德国 0059",
+        "德国 0038",
+        "德国 0053",
+        "德国 0061",
+        "德国 0130",
+        "德国 0136",
+        "德国 0132",
+        "新加坡 0040",
+        "德国 0129",
+        "德国 0060",
+        "德国 0138",
+        "新加坡 0038",
+        "英国 0257",
+        "英国 0220",
+        "英国 0255",
+        "英国 0126",
+        "阿联酋 0020",
+        "阿联酋 0021",
+        "英国 0256",
+        "阿联酋 0003",
+        "英国 0228",
+        "英国 0232",
+        "英国 0230",
+        "英国 0226",
+        "英国 0233",
+        "英国 0221",
+        "英国 0246",
+        "德国 0103",
+        "英国 0223",
+        "★ 香港 0033[商业]",
+        "美国 1976",
+        "英国 0225",
+        "美国 2007",
+        "立陶宛 0006",
+        "美国 2037",
+        "美国 0811",
+        "美国 1994",
+        "德国 0630",
+        "美国 1993",
+        "美国 2036",
+        "美国 2009",
+        "美国 2018",
+        "美国 1991",
+        "英国 0484",
+        "加拿大 0035",
+        "美国 1981",
+        "美国 2020",
+        "加拿大 0010",
+        "美国 2001",
+        "美国 1971",
+        "美国 0974",
+        "美国 2021",
+        "美国 1982",
+        "美国 2029",
+        "美国 2034",
+        "美国 1996",
+        "美国 2008",
+        "新加坡 0050",
+        "德国 0637",
+        "★ 未知 0628[商业]",
+        "美国 1978",
+        "★ 未知 0617[商业]",
+        "美国 2033",
+        "美国 2028",
+        "美国 2024",
+        "阿联酋 0092",
+        "美国 2050",
+        "加拿大 0029",
+        "英国 0485",
+        "德国 0635",
+        "阿联酋 0091",
+        "加拿大 0037",
+        "英国 0297",
+        "德国 0634",
+        "美国 0963",
+        "美国 2017",
+        "法国 0173",
+        "罗马尼亚 0013",
+        "罗马尼亚 0016",
+        "荷兰 0248",
+        "德国 0141",
+        "德国 0629",
+        "罗马尼亚 0017",
+        "荷兰 0250",
+        "德国 0633",
+        "罗马尼亚 0006",
+        "荷兰 0247",
+        "荷兰 0245",
+        "美国 2006",
+        "美国 2030",
+        "加拿大 0068",
+        "德国 0632",
+        "荷兰 0252",
+        "罗马尼亚 0049",
+        "荷兰 0246",
+        "罗马尼亚 0012",
+        "罗马尼亚 0048",
+        "罗马尼亚 0019",
+        "荷兰 0251",
+        "罗马尼亚 0014",
+        "荷兰 0249",
+        "罗马尼亚 0015",
+        "罗马尼亚 0050",
+        "罗马尼亚 0062",
+        "美国 2233",
+        "罗马尼亚 0052",
+        "美国 0977",
+        "美国 2005",
+        "美国 0847",
+        "罗马尼亚 0018",
+        "德国 0015",
+        "捷克 0034",
+        "美国 0969",
+        "美国 0979",
+        "加拿大 0031",
+        "美国 0965",
+        "澳大利亚 0022",
+        "厄瓜多尔 0002",
+        "加拿大 0012",
+        "加拿大 0114",
+        "美国 1970",
+        "加拿大 0009",
+        "加拿大 0082",
+        "★ 台湾 0106[住宅]",
+        "★ 台湾 0105[商业]",
+        "未知 0901"
       ],
       "type": "select"
     }
