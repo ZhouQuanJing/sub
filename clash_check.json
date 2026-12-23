@@ -55,7 +55,7 @@
   "mode": "rule",
   "proxies": [
     {
-      "name": "香港 0258[324ms]",
+      "name": "香港 0258",
       "password": "null",
       "port": 443,
       "server": "fan.240104.xyz",
@@ -65,7 +65,7 @@
       "username": "null"
     },
     {
-      "name": "德国 0749[625ms]",
+      "name": "德国 0749",
       "password": "a490467c-f9cc-48a8-a70f-cee03377b971",
       "port": 10022,
       "server": "noded10.gykisjdcth.top",
@@ -103,7 +103,7 @@
       "xudp": true
     },
     {
-      "name": "泰国 0035[648ms]",
+      "name": "★ 泰国 0035[商业]",
       "password": "VAwyJQX0iKMJiyCw5UVK9wGH",
       "port": 42000,
       "server": "103.14.164.30",
@@ -111,7 +111,7 @@
       "username": "route164JIa2CBPxfy"
     },
     {
-      "name": "香港 0259[650ms]",
+      "name": "香港 0259",
       "password": "123",
       "port": 8888,
       "server": "47.243.225.10",
@@ -119,7 +119,7 @@
       "username": "123"
     },
     {
-      "name": "泰国 0029[651ms]",
+      "name": "★ 泰国 0029[商业]",
       "password": "YlRoWvE0dL_cUqS94wPeKnA4",
       "port": 62000,
       "server": "87.84.49.206",
@@ -127,7 +127,7 @@
       "username": "ks878449260d"
     },
     {
-      "name": "美国 2393[789ms]",
+      "name": "美国 2393",
       "port": 9002,
       "server": "138.199.35.195",
       "skip-cert-verify": true,
@@ -139,7 +139,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2378[793ms]",
+      "name": "美国 2378",
       "port": 9002,
       "server": "138.199.35.215",
       "skip-cert-verify": true,
@@ -151,7 +151,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2380[799ms]",
+      "name": "美国 2380",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.220",
@@ -161,7 +161,7 @@
       "username": "null"
     },
     {
-      "name": "美国 2389[800ms]",
+      "name": "美国 2389",
       "password": "",
       "port": 9002,
       "server": "138.199.35.200",
@@ -174,7 +174,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2383[802ms]",
+      "name": "美国 2383",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.199",
@@ -187,7 +187,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2397[804ms]",
+      "name": "美国 2397",
       "password": "None",
       "port": 9002,
       "server": "138.199.35.211",
@@ -200,7 +200,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2373[804ms]",
+      "name": "美国 2373",
       "password": "",
       "port": 9002,
       "server": "138.199.35.212",
@@ -213,7 +213,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2370[816ms]",
+      "name": "美国 2370",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.216",
@@ -223,7 +223,7 @@
       "username": "null"
     },
     {
-      "name": "美国 2376[817ms]",
+      "name": "美国 2376",
       "port": 9002,
       "server": "138.199.35.220",
       "skip-cert-verify": true,
@@ -235,7 +235,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2392[818ms]",
+      "name": "美国 2392",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.207",
@@ -245,7 +245,7 @@
       "username": "null"
     },
     {
-      "name": "美国 2398[818ms]",
+      "name": "美国 2398",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.214",
@@ -256,7 +256,7 @@
       "username": "null"
     },
     {
-      "name": "美国 2371[819ms]",
+      "name": "美国 2371",
       "password": "None",
       "port": 9002,
       "server": "138.199.35.219",
@@ -269,7 +269,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2394[822ms]",
+      "name": "美国 2394",
       "password": "None",
       "port": 9002,
       "server": "138.199.35.206",
@@ -282,7 +282,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2395[822ms]",
+      "name": "美国 2395",
       "password": "None",
       "port": 9002,
       "server": "138.199.35.216",
@@ -295,7 +295,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2391[824ms]",
+      "name": "美国 2391",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.217",
@@ -309,7 +309,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2382[825ms]",
+      "name": "美国 2382",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.198",
@@ -323,7 +323,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2379[826ms]",
+      "name": "美国 2379",
       "password": "",
       "port": 9002,
       "server": "138.199.35.207",
@@ -336,7 +336,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2388[827ms]",
+      "name": "美国 2388",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.202",
@@ -350,7 +350,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2387[828ms]",
+      "name": "美国 2387",
       "port": 9002,
       "server": "138.199.35.205",
       "skip-cert-verify": true,
@@ -361,7 +361,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2375[829ms]",
+      "name": "美国 2375",
       "port": 9002,
       "server": "138.199.35.206",
       "skip-cert-verify": true,
@@ -372,7 +372,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2372[829ms]",
+      "name": "美国 2372",
       "port": 9002,
       "server": "138.199.35.216",
       "skip-cert-verify": true,
@@ -383,7 +383,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2381[831ms]",
+      "name": "美国 2381",
       "port": 9002,
       "server": "138.199.35.201",
       "skip-cert-verify": true,
@@ -394,7 +394,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2390[836ms]",
+      "name": "美国 2390",
       "password": "",
       "port": 9002,
       "server": "138.199.35.197",
@@ -407,7 +407,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2386[852ms]",
+      "name": "美国 2386",
       "port": 9002,
       "server": "138.199.35.217",
       "skip-cert-verify": true,
@@ -418,7 +418,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2367[852ms]",
+      "name": "美国 2367",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.219",
@@ -429,7 +429,7 @@
       "username": "null"
     },
     {
-      "name": "美国 2374[853ms]",
+      "name": "美国 2374",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.206",
@@ -439,7 +439,7 @@
       "username": "null"
     },
     {
-      "name": "美国 2384[854ms]",
+      "name": "美国 2384",
       "password": "null",
       "port": 9002,
       "server": "138.199.35.195",
@@ -452,7 +452,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "美国 2455[854ms]",
+      "name": "美国 2455",
       "port": 9002,
       "server": "138.199.35.198",
       "skip-cert-verify": true,
@@ -460,7 +460,7 @@
       "type": "http"
     },
     {
-      "name": "美国 2385[864ms]",
+      "name": "美国 2385",
       "port": 9002,
       "server": "138.199.35.196",
       "skip-cert-verify": true,
@@ -471,7 +471,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "新加坡 0406[866ms]",
+      "name": "新加坡 0406",
       "port": 9443,
       "server": "149.88.99.209",
       "skip-cert-verify": true,
@@ -481,7 +481,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "法国 0230[891ms]",
+      "name": "法国 0230",
       "password": "freeuser1",
       "port": 9251,
       "server": "fr012.freeconnect.link",
@@ -490,7 +490,7 @@
       "username": "freeuser1"
     },
     {
-      "name": "法国 0224[895ms]",
+      "name": "法国 0224",
       "password": "freeuser1",
       "port": 9251,
       "server": "fr017.freeconnect.link",
@@ -499,7 +499,7 @@
       "username": "freeuser1"
     },
     {
-      "name": "罗马尼亚 0026[927ms]",
+      "name": "罗马尼亚 0026",
       "password": "null",
       "port": 9002,
       "server": "193.176.84.33",
@@ -510,7 +510,7 @@
       "username": "null"
     },
     {
-      "name": "美国 2408[1004ms]",
+      "name": "美国 2408",
       "password": "freeuser1",
       "port": 9251,
       "server": "dl1-us.freeconnect.link",
@@ -519,7 +519,7 @@
       "username": "freeuser1"
     },
     {
-      "name": "罗马尼亚 0047[1029ms]",
+      "name": "罗马尼亚 0047",
       "port": 9002,
       "server": "193.176.84.22",
       "skip-cert-verify": true,
@@ -528,7 +528,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0043[1065ms]",
+      "name": "罗马尼亚 0043",
       "port": 9002,
       "server": "193.176.84.17",
       "skip-cert-verify": true,
@@ -537,7 +537,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0045[1066ms]",
+      "name": "罗马尼亚 0045",
       "port": 9002,
       "server": "193.176.84.30",
       "skip-cert-verify": true,
@@ -546,7 +546,7 @@
       "type": "http"
     },
     {
-      "name": "荷兰 0301[1067ms]",
+      "name": "荷兰 0301",
       "port": 9002,
       "server": "84.17.47.125",
       "skip-cert-verify": true,
@@ -556,7 +556,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "罗马尼亚 0044[1067ms]",
+      "name": "罗马尼亚 0044",
       "port": 9002,
       "server": "193.176.84.40",
       "skip-cert-verify": true,
@@ -565,7 +565,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0028[1078ms]",
+      "name": "罗马尼亚 0028",
       "port": 9002,
       "server": "193.176.84.24",
       "skip-cert-verify": true,
@@ -573,7 +573,7 @@
       "type": "http"
     },
     {
-      "name": "荷兰 0318[1096ms]",
+      "name": "荷兰 0318",
       "port": 9002,
       "server": "84.17.47.147",
       "skip-cert-verify": true,
@@ -581,7 +581,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0024[1100ms]",
+      "name": "罗马尼亚 0024",
       "port": 9002,
       "server": "193.176.84.34",
       "skip-cert-verify": true,
@@ -589,7 +589,7 @@
       "type": "http"
     },
     {
-      "name": "荷兰 0305[1114ms]",
+      "name": "荷兰 0305",
       "port": 9002,
       "server": "84.17.47.124",
       "skip-cert-verify": true,
@@ -618,7 +618,7 @@
       }
     },
     {
-      "name": "罗马尼亚 0032[1121ms]",
+      "name": "罗马尼亚 0032",
       "password": "",
       "port": 9002,
       "server": "193.176.84.27",
@@ -630,7 +630,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "荷兰 0306[1126ms]",
+      "name": "荷兰 0306",
       "password": "None",
       "port": 9002,
       "server": "84.17.47.148",
@@ -641,7 +641,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "罗马尼亚 0036[1127ms]",
+      "name": "罗马尼亚 0036",
       "password": "null",
       "port": 9002,
       "server": "193.176.84.35",
@@ -652,7 +652,7 @@
       "username": "null"
     },
     {
-      "name": "罗马尼亚 0048[1137ms]",
+      "name": "罗马尼亚 0048",
       "port": 9002,
       "server": "193.176.84.21",
       "skip-cert-verify": true,
@@ -661,7 +661,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0034[1139ms]",
+      "name": "罗马尼亚 0034",
       "password": "null",
       "port": 9002,
       "server": "193.176.84.23",
@@ -671,7 +671,7 @@
       "username": "null"
     },
     {
-      "name": "罗马尼亚 0021[1140ms]",
+      "name": "罗马尼亚 0021",
       "password": "null",
       "port": 9002,
       "server": "193.176.84.31",
@@ -681,7 +681,7 @@
       "username": "null"
     },
     {
-      "name": "罗马尼亚 0039[1142ms]",
+      "name": "罗马尼亚 0039",
       "port": 9002,
       "server": "193.176.84.39",
       "skip-cert-verify": true,
@@ -689,7 +689,7 @@
       "type": "http"
     },
     {
-      "name": "法国 0225[1144ms]",
+      "name": "法国 0225",
       "password": "freeuser1",
       "port": 9251,
       "server": "fr007.freeconnect.link",
@@ -698,7 +698,7 @@
       "username": "freeuser1"
     },
     {
-      "name": "罗马尼亚 0038[1153ms]",
+      "name": "罗马尼亚 0038",
       "port": 9002,
       "server": "193.176.84.36",
       "skip-cert-verify": true,
@@ -707,7 +707,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0035[1158ms]",
+      "name": "罗马尼亚 0035",
       "port": 9002,
       "server": "193.176.84.25",
       "skip-cert-verify": true,
@@ -716,7 +716,7 @@
       "type": "http"
     },
     {
-      "name": "荷兰 0302[1168ms]",
+      "name": "荷兰 0302",
       "password": "None",
       "port": 9002,
       "server": "84.17.47.123",
@@ -727,7 +727,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "罗马尼亚 0030[1170ms]",
+      "name": "罗马尼亚 0030",
       "port": 9002,
       "server": "193.176.84.35",
       "skip-cert-verify": true,
@@ -736,7 +736,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0041[1172ms]",
+      "name": "罗马尼亚 0041",
       "port": 9002,
       "server": "193.176.84.20",
       "skip-cert-verify": true,
@@ -745,7 +745,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0029[1175ms]",
+      "name": "罗马尼亚 0029",
       "port": 9002,
       "server": "193.176.84.19",
       "skip-cert-verify": true,
@@ -754,7 +754,7 @@
       "type": "http"
     },
     {
-      "name": "越南 0020[1177ms]",
+      "name": "★ 越南 0020[住宅]",
       "password": "jHsK2gqs",
       "port": 62000,
       "server": "103.184.113.164",
@@ -762,7 +762,7 @@
       "username": "qT46DZLv"
     },
     {
-      "name": "罗马尼亚 0033[1178ms]",
+      "name": "罗马尼亚 0033",
       "password": "null",
       "port": 9002,
       "server": "193.176.84.27",
@@ -772,7 +772,7 @@
       "username": "null"
     },
     {
-      "name": "罗马尼亚 0027[1180ms]",
+      "name": "罗马尼亚 0027",
       "password": "",
       "port": 9002,
       "server": "193.176.84.16",
@@ -784,7 +784,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "印度尼西亚 0008[1181ms]",
+      "name": "★ 印度尼西亚 0008[商业]",
       "password": "APJ7RmY9",
       "port": 62000,
       "server": "202.155.99.119",
@@ -792,7 +792,7 @@
       "username": "gebHTLF6"
     },
     {
-      "name": "荷兰 0300[1195ms]",
+      "name": "荷兰 0300",
       "password": "None",
       "port": 9002,
       "server": "84.17.47.149",
@@ -803,7 +803,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "荷兰 0303[1200ms]",
+      "name": "荷兰 0303",
       "password": "null",
       "port": 9002,
       "server": "84.17.47.146",
@@ -813,7 +813,7 @@
       "username": "null"
     },
     {
-      "name": "荷兰 0308[1207ms]",
+      "name": "荷兰 0308",
       "password": "null",
       "port": 9002,
       "server": "84.17.47.123",
@@ -825,7 +825,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "罗马尼亚 0037[1207ms]",
+      "name": "罗马尼亚 0037",
       "port": 9002,
       "server": "193.176.84.32",
       "skip-cert-verify": true,
@@ -834,7 +834,7 @@
       "type": "http"
     },
     {
-      "name": "荷兰 0309[1213ms]",
+      "name": "荷兰 0309",
       "password": "",
       "port": 23856,
       "server": "51.159.225.196",
@@ -846,7 +846,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "罗马尼亚 0023[1222ms]",
+      "name": "罗马尼亚 0023",
       "port": 9002,
       "server": "193.176.84.37",
       "skip-cert-verify": true,
@@ -855,7 +855,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0049[1244ms]",
+      "name": "罗马尼亚 0049",
       "port": 9002,
       "server": "193.176.84.38",
       "skip-cert-verify": true,
@@ -864,7 +864,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0025[1251ms]",
+      "name": "罗马尼亚 0025",
       "port": 9002,
       "server": "193.176.84.31",
       "skip-cert-verify": true,
@@ -873,7 +873,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0046[1258ms]",
+      "name": "罗马尼亚 0046",
       "port": 9002,
       "server": "193.176.84.23",
       "skip-cert-verify": true,
@@ -882,7 +882,7 @@
       "type": "http"
     },
     {
-      "name": "罗马尼亚 0040[1263ms]",
+      "name": "罗马尼亚 0040",
       "password": "null",
       "port": 9002,
       "server": "193.176.84.26",
@@ -892,7 +892,7 @@
       "username": "null"
     },
     {
-      "name": "荷兰 0311[1269ms]",
+      "name": "荷兰 0311",
       "password": "freeuser1",
       "port": 9251,
       "server": "nl229.freeconnect.link",
@@ -901,7 +901,7 @@
       "username": "freeuser1"
     },
     {
-      "name": "荷兰 0315[1275ms]",
+      "name": "荷兰 0315",
       "password": "freeuser1",
       "port": 9251,
       "server": "nl205.freeconnect.link",
@@ -911,7 +911,7 @@
       "username": "freeuser1"
     },
     {
-      "name": "罗马尼亚 0031[1294ms]",
+      "name": "罗马尼亚 0031",
       "password": "null",
       "port": 9002,
       "server": "193.176.84.19",
@@ -921,7 +921,7 @@
       "username": "null"
     },
     {
-      "name": "波黑 0002[1357ms]",
+      "name": "波黑 0002",
       "password": "None",
       "port": 9443,
       "server": "185.164.35.16",
@@ -933,7 +933,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "英国 0635[1368ms]",
+      "name": "★ 英国 0635[商业]",
       "password": "Ksnervw2",
       "port": 42000,
       "server": "87.81.70.239",
@@ -941,7 +941,7 @@
       "username": "user2523"
     },
     {
-      "name": "荷兰 0298[1378ms]",
+      "name": "荷兰 0298",
       "password": "null",
       "port": 9002,
       "server": "84.17.47.148",
@@ -953,7 +953,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "荷兰 0304[1383ms]",
+      "name": "荷兰 0304",
       "password": "null",
       "port": 9002,
       "server": "84.17.47.147",
@@ -964,7 +964,7 @@
       "username": "null"
     },
     {
-      "name": "罗马尼亚 0022[1402ms]",
+      "name": "罗马尼亚 0022",
       "port": 9002,
       "server": "193.176.84.26",
       "skip-cert-verify": true,
@@ -974,7 +974,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "德国 0735[1404ms]",
+      "name": "德国 0735",
       "port": 9002,
       "server": "158.173.154.1",
       "skip-cert-verify": true,
@@ -984,7 +984,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "荷兰 0316[1405ms]",
+      "name": "荷兰 0316",
       "port": 9002,
       "server": "84.17.47.150",
       "skip-cert-verify": true,
@@ -992,7 +992,7 @@
       "type": "http"
     },
     {
-      "name": "美国 2454[1442ms]",
+      "name": "★ 美国 2454[商业]",
       "port": 8090,
       "server": "209.148.53.153",
       "skip-cert-verify": true,
@@ -1000,7 +1000,7 @@
       "type": "http"
     },
     {
-      "name": "厄瓜多尔 0002[1443ms]",
+      "name": "厄瓜多尔 0002",
       "password": "",
       "port": 9443,
       "server": "38.165.231.71",
@@ -1012,7 +1012,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "荷兰 0314[1454ms]",
+      "name": "荷兰 0314",
       "password": "freeuser1",
       "port": 9251,
       "server": "nl199.freeconnect.link",
@@ -1021,7 +1021,7 @@
       "username": "freeuser1"
     },
     {
-      "name": "荷兰 0299[1455ms]",
+      "name": "荷兰 0299",
       "password": "null",
       "port": 9002,
       "server": "84.17.47.125",
@@ -1033,7 +1033,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "捷克 0047[1531ms]",
+      "name": "捷克 0047",
       "password": "None",
       "port": 9443,
       "server": "152.233.16.174",
@@ -1044,7 +1044,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "日本 0439[1549ms]",
+      "name": "★ 日本 0439[商业]",
       "password": "J5rM2xL9",
       "port": 42000,
       "server": "103.248.150.238",
@@ -1053,7 +1053,7 @@
       "username": "tB4vN7qP"
     },
     {
-      "name": "美国 2412[1567ms]",
+      "name": "★ 美国 2412[商业]",
       "password": "6286105c-fb6d-11ef-be96-f23c93136cb3",
       "port": 5443,
       "server": "3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com",
@@ -1062,7 +1062,7 @@
       "username": "6286105c-fb6d-11ef-be96-f23c93136cb3"
     },
     {
-      "name": "未知 0727[1620ms]",
+      "name": "★ 未知 0727[商业]",
       "port": 443,
       "server": "172.64.68.89",
       "skip-cert-verify": true,
@@ -1070,7 +1070,7 @@
       "type": "http"
     },
     {
-      "name": "未知 0728[1675ms]",
+      "name": "★ 未知 0728[商业]",
       "password": "",
       "port": 443,
       "server": "172.64.69.89",
@@ -1083,7 +1083,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "德国 0736[1728ms]",
+      "name": "德国 0736",
       "port": 9002,
       "server": "158.173.154.5",
       "skip-cert-verify": true,
@@ -1093,7 +1093,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "德国 0734[1804ms]",
+      "name": "德国 0734",
       "password": "None",
       "port": 9002,
       "server": "158.173.154.4",
@@ -1104,7 +1104,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "荷兰 0312[2231ms]",
+      "name": "荷兰 0312",
       "password": "freeuser1",
       "port": 9251,
       "server": "nl209.freeconnect.link",
@@ -1113,7 +1113,7 @@
       "username": "freeuser1"
     },
     {
-      "name": "荷兰 0313[2475ms]",
+      "name": "荷兰 0313",
       "password": "freeuser1",
       "port": 9251,
       "server": "nl202.freeconnect.link",
@@ -1122,7 +1122,7 @@
       "username": "freeuser1"
     },
     {
-      "name": "日本 0435[2667ms]",
+      "name": "★ 日本 0435[住宅]",
       "port": 443,
       "server": "fan.571589.xyz",
       "sni": "fan.571589.xyz",
@@ -1144,108 +1144,108 @@
     {
       "name": "🚀 所有节点",
       "proxies": [
-        "香港 0258[324ms]",
-        "德国 0749[625ms]",
+        "香港 0258",
+        "德国 0749",
         "未知 0869[648ms]",
-        "泰国 0035[648ms]",
-        "香港 0259[650ms]",
-        "泰国 0029[651ms]",
-        "美国 2393[789ms]",
-        "美国 2378[793ms]",
-        "美国 2380[799ms]",
-        "美国 2389[800ms]",
-        "美国 2383[802ms]",
-        "美国 2397[804ms]",
-        "美国 2373[804ms]",
-        "美国 2370[816ms]",
-        "美国 2376[817ms]",
-        "美国 2392[818ms]",
-        "美国 2398[818ms]",
-        "美国 2371[819ms]",
-        "美国 2394[822ms]",
-        "美国 2395[822ms]",
-        "美国 2391[824ms]",
-        "美国 2382[825ms]",
-        "美国 2379[826ms]",
-        "美国 2388[827ms]",
-        "美国 2387[828ms]",
-        "美国 2375[829ms]",
-        "美国 2372[829ms]",
-        "美国 2381[831ms]",
-        "美国 2390[836ms]",
-        "美国 2386[852ms]",
-        "美国 2367[852ms]",
-        "美国 2374[853ms]",
-        "美国 2384[854ms]",
-        "美国 2455[854ms]",
-        "美国 2385[864ms]",
-        "新加坡 0406[866ms]",
-        "法国 0230[891ms]",
-        "法国 0224[895ms]",
-        "罗马尼亚 0026[927ms]",
-        "美国 2408[1004ms]",
-        "罗马尼亚 0047[1029ms]",
-        "罗马尼亚 0043[1065ms]",
-        "罗马尼亚 0045[1066ms]",
-        "荷兰 0301[1067ms]",
-        "罗马尼亚 0044[1067ms]",
-        "罗马尼亚 0028[1078ms]",
-        "荷兰 0318[1096ms]",
-        "罗马尼亚 0024[1100ms]",
-        "荷兰 0305[1114ms]",
+        "★ 泰国 0035[商业]",
+        "香港 0259",
+        "★ 泰国 0029[商业]",
+        "美国 2393",
+        "美国 2378",
+        "美国 2380",
+        "美国 2389",
+        "美国 2383",
+        "美国 2397",
+        "美国 2373",
+        "美国 2370",
+        "美国 2376",
+        "美国 2392",
+        "美国 2398",
+        "美国 2371",
+        "美国 2394",
+        "美国 2395",
+        "美国 2391",
+        "美国 2382",
+        "美国 2379",
+        "美国 2388",
+        "美国 2387",
+        "美国 2375",
+        "美国 2372",
+        "美国 2381",
+        "美国 2390",
+        "美国 2386",
+        "美国 2367",
+        "美国 2374",
+        "美国 2384",
+        "美国 2455",
+        "美国 2385",
+        "新加坡 0406",
+        "法国 0230",
+        "法国 0224",
+        "罗马尼亚 0026",
+        "美国 2408",
+        "罗马尼亚 0047",
+        "罗马尼亚 0043",
+        "罗马尼亚 0045",
+        "荷兰 0301",
+        "罗马尼亚 0044",
+        "罗马尼亚 0028",
+        "荷兰 0318",
+        "罗马尼亚 0024",
+        "荷兰 0305",
         "美国 1688[1115ms]",
-        "罗马尼亚 0032[1121ms]",
-        "荷兰 0306[1126ms]",
-        "罗马尼亚 0036[1127ms]",
-        "罗马尼亚 0048[1137ms]",
-        "罗马尼亚 0034[1139ms]",
-        "罗马尼亚 0021[1140ms]",
-        "罗马尼亚 0039[1142ms]",
-        "法国 0225[1144ms]",
-        "罗马尼亚 0038[1153ms]",
-        "罗马尼亚 0035[1158ms]",
-        "荷兰 0302[1168ms]",
-        "罗马尼亚 0030[1170ms]",
-        "罗马尼亚 0041[1172ms]",
-        "罗马尼亚 0029[1175ms]",
-        "越南 0020[1177ms]",
-        "罗马尼亚 0033[1178ms]",
-        "罗马尼亚 0027[1180ms]",
-        "印度尼西亚 0008[1181ms]",
-        "荷兰 0300[1195ms]",
-        "荷兰 0303[1200ms]",
-        "荷兰 0308[1207ms]",
-        "罗马尼亚 0037[1207ms]",
-        "荷兰 0309[1213ms]",
-        "罗马尼亚 0023[1222ms]",
-        "罗马尼亚 0049[1244ms]",
-        "罗马尼亚 0025[1251ms]",
-        "罗马尼亚 0046[1258ms]",
-        "罗马尼亚 0040[1263ms]",
-        "荷兰 0311[1269ms]",
-        "荷兰 0315[1275ms]",
-        "罗马尼亚 0031[1294ms]",
-        "波黑 0002[1357ms]",
-        "英国 0635[1368ms]",
-        "荷兰 0298[1378ms]",
-        "荷兰 0304[1383ms]",
-        "罗马尼亚 0022[1402ms]",
-        "德国 0735[1404ms]",
-        "荷兰 0316[1405ms]",
-        "美国 2454[1442ms]",
-        "厄瓜多尔 0002[1443ms]",
-        "荷兰 0314[1454ms]",
-        "荷兰 0299[1455ms]",
-        "捷克 0047[1531ms]",
-        "日本 0439[1549ms]",
-        "美国 2412[1567ms]",
-        "未知 0727[1620ms]",
-        "未知 0728[1675ms]",
-        "德国 0736[1728ms]",
-        "德国 0734[1804ms]",
-        "荷兰 0312[2231ms]",
-        "荷兰 0313[2475ms]",
-        "日本 0435[2667ms]",
+        "罗马尼亚 0032",
+        "荷兰 0306",
+        "罗马尼亚 0036",
+        "罗马尼亚 0048",
+        "罗马尼亚 0034",
+        "罗马尼亚 0021",
+        "罗马尼亚 0039",
+        "法国 0225",
+        "罗马尼亚 0038",
+        "罗马尼亚 0035",
+        "荷兰 0302",
+        "罗马尼亚 0030",
+        "罗马尼亚 0041",
+        "罗马尼亚 0029",
+        "★ 越南 0020[住宅]",
+        "罗马尼亚 0033",
+        "罗马尼亚 0027",
+        "★ 印度尼西亚 0008[商业]",
+        "荷兰 0300",
+        "荷兰 0303",
+        "荷兰 0308",
+        "罗马尼亚 0037",
+        "荷兰 0309",
+        "罗马尼亚 0023",
+        "罗马尼亚 0049",
+        "罗马尼亚 0025",
+        "罗马尼亚 0046",
+        "罗马尼亚 0040",
+        "荷兰 0311",
+        "荷兰 0315",
+        "罗马尼亚 0031",
+        "波黑 0002",
+        "★ 英国 0635[商业]",
+        "荷兰 0298",
+        "荷兰 0304",
+        "罗马尼亚 0022",
+        "德国 0735",
+        "荷兰 0316",
+        "★ 美国 2454[商业]",
+        "厄瓜多尔 0002",
+        "荷兰 0314",
+        "荷兰 0299",
+        "捷克 0047",
+        "★ 日本 0439[商业]",
+        "★ 美国 2412[商业]",
+        "★ 未知 0727[商业]",
+        "★ 未知 0728[商业]",
+        "德国 0736",
+        "德国 0734",
+        "荷兰 0312",
+        "荷兰 0313",
+        "★ 日本 0435[住宅]",
         "日本 0434[2696ms]"
       ],
       "type": "select"
