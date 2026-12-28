@@ -55,7 +55,7 @@
   "mode": "rule",
   "proxies": [
     {
-      "name": "香港 0327[336ms]",
+      "name": "香港 0327",
       "port": 443,
       "server": "fan.240104.xyz",
       "skip-cert-verify": true,
@@ -64,7 +64,7 @@
       "udp": true
     },
     {
-      "name": "未知 3017[806ms]",
+      "name": "★ 未知 3017[商业]",
       "password": "",
       "port": 443,
       "server": "172.64.68.89",
@@ -78,7 +78,7 @@
     },
     {
       "cipher": "chacha20-ietf-poly1305",
-      "name": "拉脱维亚 0004[846ms]",
+      "name": "拉脱维亚 0004",
       "network": "tcp",
       "password": "lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_",
       "port": 7341,
@@ -89,7 +89,7 @@
       "udp": true
     },
     {
-      "name": "未知 3020[860ms]",
+      "name": "★ 未知 3020[商业]",
       "password": "null",
       "port": 443,
       "server": "172.64.68.89",
@@ -102,7 +102,7 @@
       "x-toolall-mihomo": true
     },
     {
-      "name": "法国 0001[864ms]",
+      "name": "法国 0001",
       "network": "tcp",
       "password": "dongtaiwang.com",
       "port": 55001,
@@ -140,7 +140,7 @@
       "client-fingerprint": "firefox",
       "encryption": "none",
       "flow": "xtls-rprx-vision",
-      "name": "俄罗斯联邦 0104[947ms]",
+      "name": "俄罗斯联邦 0104",
       "network": "tcp",
       "port": 443,
       "reality-opts": {
@@ -159,7 +159,7 @@
     {
       "client-fingerprint": "qq",
       "flow": "xtls-rprx-vision",
-      "name": "瑞典 0094[964ms]",
+      "name": "瑞典 0094",
       "network": "tcp",
       "port": 8443,
       "server": "sw3.abyssguard.online",
@@ -173,7 +173,7 @@
     {
       "client-fingerprint": "chrome",
       "flow": "xtls-rprx-vision",
-      "name": "美国 1468[966ms]",
+      "name": "美国 1468",
       "network": "raw",
       "port": 443,
       "reality-opts": {
@@ -190,7 +190,7 @@
       "uuid": "187a5654-dea9-4637-b072-eb0580387ea6"
     },
     {
-      "name": "瑞典 0185[1124ms]",
+      "name": "瑞典 0185",
       "port": 8443,
       "server": "77.221.136.60",
       "skip-cert-verify": true,
@@ -201,7 +201,7 @@
     {
       "client-fingerprint": "edge",
       "flow": "xtls-rprx-vision",
-      "name": "美国 1466[1146ms]",
+      "name": "美国 1466",
       "network": "raw",
       "port": 443,
       "reality-opts": {
@@ -219,7 +219,7 @@
     },
     {
       "cipher": "chacha20-ietf-poly1305",
-      "name": "拉脱维亚 0003[1154ms]",
+      "name": "拉脱维亚 0003",
       "network": "tcp",
       "password": "lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_",
       "port": 7341,
@@ -233,7 +233,7 @@
       "client-fingerprint": "chrome",
       "headerType": "none",
       "host": "rockdash113.argonaft2.online",
-      "name": "美国 2376[1155ms]",
+      "name": "美国 2376",
       "network": "ws",
       "port": 7443,
       "server": "201.24.113.15",
@@ -251,7 +251,7 @@
       }
     },
     {
-      "name": "泰国 0032[1334ms]",
+      "name": "★ 泰国 0032[商业]",
       "password": "VAwyJQX0iKMJiyCw5UVK9wGH",
       "port": 42000,
       "server": "103.14.164.30",
@@ -260,7 +260,7 @@
     },
     {
       "client-fingerprint": "android",
-      "name": "伊朗 0291[1370ms]",
+      "name": "伊朗 0291",
       "network": "tcp",
       "port": 443,
       "server": "v5p.sabermusic.ir",
@@ -271,7 +271,7 @@
       "uuid": "eaeb9077-b90c-45e3-a52c-da847f5f86d7"
     },
     {
-      "name": "美国 5237[1466ms]",
+      "name": "★ 美国 5237[移动]",
       "port": 8443,
       "server": "162.191.87.112",
       "skip-cert-verify": true,
@@ -301,7 +301,7 @@
       }
     },
     {
-      "name": "未知 3019[1870ms]",
+      "name": "★ 未知 3019[商业]",
       "port": 443,
       "server": "172.64.69.89",
       "skip-cert-verify": true,
@@ -313,7 +313,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "美国 3420[1930ms]",
+      "name": "美国 3420",
       "network": "ws",
       "port": 8880,
       "server": "69.63.214.118",
@@ -333,7 +333,7 @@
     {
       "alterId": 0,
       "cipher": "auto",
-      "name": "未知 2818[2410ms]",
+      "name": "未知 2818",
       "network": "ws",
       "port": 443,
       "server": "gdp-permalink-miscellaneous-canal.trycloudflare.com",
@@ -351,7 +351,7 @@
       }
     },
     {
-      "name": "日本 0583[2553ms]",
+      "name": "★ 日本 0583[商业]",
       "password": "exaxgqkKkd0TAMrCxeonWg==",
       "port": 443,
       "server": "jpgmo102-cdn-route.couldflare-cdn.com",
@@ -361,7 +361,7 @@
       "username": "mrwdfNTD8M79LCukCieldrqZWqs="
     },
     {
-      "name": "日本 0586[2655ms]",
+      "name": "★ 日本 0586[住宅]",
       "port": 443,
       "server": "fan.571589.xyz",
       "skip-cert-verify": true,
@@ -370,7 +370,7 @@
       "type": "http"
     },
     {
-      "name": "日本 0581[2680ms]",
+      "name": "★ 日本 0581[商业]",
       "password": "exaxgqkKkd0TAMrCxeonWg==",
       "port": 443,
       "server": "jpgmo101-cdn-route.couldflare-cdn.com",
@@ -379,7 +379,7 @@
       "username": "mrwdfNTD8M79LCukCieldrqZWqs="
     },
     {
-      "name": "日本 0585[2840ms]",
+      "name": "★ 日本 0585[住宅]",
       "port": 443,
       "server": "fan.587475.xyz",
       "sni": "fan.587475.xyz",
@@ -390,7 +390,7 @@
       "client-fingerprint": "chrome",
       "headerType": "none",
       "host": "6d0d3ct.se5.h1clayd.shop",
-      "name": "美国 1567[2956ms]",
+      "name": "美国 1567",
       "network": "tcp",
       "packet-encoding": "xudp",
       "port": 443,
@@ -411,32 +411,32 @@
     {
       "name": "🚀 所有节点",
       "proxies": [
-        "香港 0327[336ms]",
-        "未知 3017[806ms]",
-        "拉脱维亚 0004[846ms]",
-        "未知 3020[860ms]",
-        "法国 0001[864ms]",
+        "香港 0327",
+        "★ 未知 3017[商业]",
+        "拉脱维亚 0004",
+        "★ 未知 3020[商业]",
+        "法国 0001",
         "伊朗 0043[885ms]",
         "伊朗 0044[907ms]",
-        "俄罗斯联邦 0104[947ms]",
-        "瑞典 0094[964ms]",
-        "美国 1468[966ms]",
-        "瑞典 0185[1124ms]",
-        "美国 1466[1146ms]",
-        "拉脱维亚 0003[1154ms]",
-        "美国 2376[1155ms]",
-        "泰国 0032[1334ms]",
-        "伊朗 0291[1370ms]",
-        "美国 5237[1466ms]",
+        "俄罗斯联邦 0104",
+        "瑞典 0094",
+        "美国 1468",
+        "瑞典 0185",
+        "美国 1466",
+        "拉脱维亚 0003",
+        "美国 2376",
+        "★ 泰国 0032[商业]",
+        "伊朗 0291",
+        "★ 美国 5237[移动]",
         "未知 1559[1855ms]",
-        "未知 3019[1870ms]",
-        "美国 3420[1930ms]",
-        "未知 2818[2410ms]",
-        "日本 0583[2553ms]",
-        "日本 0586[2655ms]",
-        "日本 0581[2680ms]",
-        "日本 0585[2840ms]",
-        "美国 1567[2956ms]"
+        "★ 未知 3019[商业]",
+        "美国 3420",
+        "未知 2818",
+        "★ 日本 0583[商业]",
+        "★ 日本 0586[住宅]",
+        "★ 日本 0581[商业]",
+        "★ 日本 0585[住宅]",
+        "美国 1567"
       ],
       "type": "select"
     }
